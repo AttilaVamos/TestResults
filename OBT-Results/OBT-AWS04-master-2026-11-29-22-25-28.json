@@ -1,0 +1,29 @@
+{
+    "OBTResult": {
+        "Env": {
+            "BuildSystem": "Rocky_8",
+            "Hardware": "CPU/Cores: 8, RAM: 31 GB",
+            "IPAddress": "10.22.254.98 (OBT-AWS04)"
+        },
+        "BuildSet": {
+            "Branch": "master",
+            "BranchDate": "",
+            "BranchSHA": "",
+            "BuildType": "RelWithDebInfo",
+            "Target": "BM/VM"
+        },
+        "Exclusion": {},
+        "ThorConfig": {
+            "Slaves": "4",
+            "Channels": "1"
+        },
+        "Tasks": [
+            {
+                "Build": {
+                    "Result": "UNAVAILABLE"
+                }
+            }
+        ],
+        "Errors": []
+    }
+}
