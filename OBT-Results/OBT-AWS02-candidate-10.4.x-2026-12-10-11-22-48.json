@@ -1,0 +1,503 @@
+{
+    "OBTResult": {
+        "Env": {
+            "BuildSystem": "Ubuntu_22_04_5_LTS",
+            "Hardware": "CPU/Cores: 16, RAM: 30 GB",
+            "IPAddress": "10.20.0.189 (OBT-AWS02)"
+        },
+        "BuildSet": {
+            "Branch": "candidate-10.4.x",
+            "BranchDate": "Wed Dec 9 23:36:50 2026",
+            "BranchSHA": "f13c3595d5dfd7d1572e058e5377d6d5cf511aed",
+            "BuildType": "RelWithDebInfo",
+            "Target": "BM/VM"
+        },
+        "Exclusion": {
+            "Build": "MAKE_CASSANDRAEMBED, COUCHBASEEMBED, USE_AZURE, USE_AWS",
+            "Documentation": "not built",
+            "Unittest": "JlibReaderWriterTestTiming, AtomicTimingTest, AtomicTimingStressTest, RWLockStressTest",
+            "MLtest": "ClassicTestModified.ecl, SVCTest.ecl",
+            "Regression": "embedded-r, embedded-js, 3rdpartyservice, mongodb, python2 compileOptions.ecl, cppembed.ecl"
+        },
+        "ThorConfig": {
+            "Slaves": "4",
+            "Channels": "1"
+        },
+        "Tasks": [
+            {
+                "Build": {
+                    "Result": "PASSED",
+                    "CMake": {
+                        "Formatted": "9 sec (00:00:09)",
+                        "RawSec": "9"
+                    },
+                    "Build": {
+                        "Formatted": "457 sec (00:07:37)",
+                        "RawSec": "457"
+                    },
+                    "Package": {
+                        "Formatted": "89 sec (00:01:29)",
+                        "RawSec": "89"
+                    },
+                    "Altogether": {
+                        "Formatted": "555 sec (00:09:15)",
+                        "RawSec": "555"
+                    }
+                }
+            },
+            {
+                "Install": {
+                    "Elaps": "No data"
+                }
+            },
+            {
+                "Unittests": {
+                    "Result": "PASSED",
+                    "Elaps": {
+                        "Formatted": "4693 sec (01:18:13)",
+                        "RawSec": "4693"
+                    },
+                    "Total": 812,
+                    "Pass": 812,
+                    "Fail": 0,
+                    "Error": 0,
+                    "Timeout": 0
+                }
+            },
+            {
+                "Wutooltests": {
+                    "Result": "PASSED",
+                    "Elaps": {
+                        "Formatted": "1 sec (00:00:01)",
+                        "RawSec": "1"
+                    },
+                    "Total": 19,
+                    "Pass": 19,
+                    "Fail": 0,
+                    "Error": 0,
+                    "Timeout": 0
+                }
+            },
+            {
+                "MLtests": {
+                    "Result": "FAILED",
+                    "DBSCAN": {
+                        "Elaps": {
+                            "Formatted": "10 sec  (00:00:10)",
+                            "RawSec": "10"
+                        },
+                        "Total": 2,
+                        "Pass": 2,
+                        "Fail": 0,
+                        "Result": "PASSED"
+                    },
+                    "GLM": {
+                        "Elaps": {
+                            "Formatted": "52 sec  (00:00:52)",
+                            "RawSec": "52"
+                        },
+                        "Total": 7,
+                        "Pass": 7,
+                        "Fail": 0,
+                        "Result": "PASSED"
+                    },
+                    "GNN": {
+                        "Elaps": {
+                            "Formatted": "10 sec  (00:00:10)",
+                            "RawSec": "10"
+                        },
+                        "Total": 4,
+                        "Pass": 1,
+                        "Fail": 3,
+                        "Result": "FAILED"
+                    },
+                    "KMeans": {
+                        "Elaps": {
+                            "Formatted": "4 sec  (00:00:04)",
+                            "RawSec": "4"
+                        },
+                        "Total": 1,
+                        "Pass": 1,
+                        "Fail": 0,
+                        "Result": "PASSED"
+                    },
+                    "LearningTrees": {
+                        "Elaps": {
+                            "Formatted": "126 sec  (00:02:06)",
+                            "RawSec": "126"
+                        },
+                        "Total": 3,
+                        "Pass": 3,
+                        "Fail": 0,
+                        "Result": "PASSED"
+                    },
+                    "PBblas": {
+                        "Elaps": {
+                            "Formatted": "13 sec  (00:00:13)",
+                            "RawSec": "13"
+                        },
+                        "Total": 2,
+                        "Pass": 2,
+                        "Fail": 0,
+                        "Result": "PASSED"
+                    },
+                    "SupportVectorMachines": {
+                        "Elaps": {
+                            "Formatted": "13 sec  (00:00:13)",
+                            "RawSec": "13"
+                        },
+                        "Total": 1,
+                        "Pass": 1,
+                        "Fail": 0,
+                        "Result": "PASSED"
+                    },
+                    "TextVectors": {
+                        "Elaps": {
+                            "Formatted": "13 sec  (00:00:13)",
+                            "RawSec": "13"
+                        },
+                        "Total": 5,
+                        "Pass": 1,
+                        "Fail": 4,
+                        "Result": "FAILED"
+                    }
+                }
+            },
+            {
+                "Setup": {
+                    "Result": "PASSED",
+                    "Hthor": {
+                        "Elaps": {
+                            "Formatted": "91 sec  (00:01:31)",
+                            "RawSec": "91"
+                        },
+                        "Total": 9,
+                        "Pass": 9,
+                        "Fail": 0,
+                        "Result": "PASSED"
+                    },
+                    "Thor": {
+                        "Elaps": {
+                            "Formatted": "31 sec  (00:00:31)",
+                            "RawSec": "31"
+                        },
+                        "Total": 9,
+                        "Pass": 9,
+                        "Fail": 0,
+                        "Result": "PASSED"
+                    },
+                    "Roxie": {
+                        "Elaps": {
+                            "Formatted": "73 sec  (00:01:13)",
+                            "RawSec": "73"
+                        },
+                        "Total": 24,
+                        "Pass": 24,
+                        "Fail": 0,
+                        "Result": "PASSED"
+                    }
+                }
+            },
+            {
+                "Regress": {
+                    "Result": "FAILED",
+                    "Hthor": {
+                        "Result": "FAILED",
+                        "Elaps": {
+                            "Formatted": "554 sec  (00:09:14)",
+                            "RawSec": "554"
+                        },
+                        "Total": 1170,
+                        "Pass": 1160,
+                        "Fail": 10
+                    },
+                    "Thor": {
+                        "Result": "FAILED",
+                        "Elaps": {
+                            "Formatted": "839 sec  (00:13:59)",
+                            "RawSec": "839"
+                        },
+                        "Total": 1032,
+                        "Pass": 1026,
+                        "Fail": 6
+                    },
+                    "Roxie": {
+                        "Result": "FAILED",
+                        "Elaps": {
+                            "Formatted": "713 sec  (00:11:53)",
+                            "RawSec": "713"
+                        },
+                        "Total": 1256,
+                        "Pass": 1246,
+                        "Fail": 10
+                    }
+                }
+            },
+            {
+                "Uninstall": {
+                    "Elaps": "No data"
+                }
+            }
+        ],
+        "Errors": [
+            {
+                "thor": {
+                    "!SetupTestOBT": {
+                        "TestId": 1,
+                        "Wuid": "W20261210-130205",
+                        "Problem": "Eclcc problem",
+                        "Code": "1",
+                        "Msg": ""
+                    },
+                    "AddTest": {
+                        "TestId": 2,
+                        "Wuid": "W20261210-130207",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-130207:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "GetRecordCountTest": {
+                        "TestId": 3,
+                        "Wuid": "W20261210-130209",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-130209:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "ReshapeTest": {
+                        "TestId": 4,
+                        "Wuid": "W20261210-130211",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-130211:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    }
+                }
+            },
+            {
+                "thor": {
+                    "SVTest2": {
+                        "TestId": 1,
+                        "Wuid": "W20261210-130505",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-130505:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "WeightsTest2": {
+                        "TestId": 3,
+                        "Wuid": "W20261210-130511",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-130511:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "getNGramsTest": {
+                        "TestId": 4,
+                        "Wuid": "W20261210-130512",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-130512:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "sentence2WordListTest": {
+                        "TestId": 5,
+                        "Wuid": "W20261210-130514",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-130514:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    }
+                }
+            },
+            {
+                "hthor": {
+                    "embedforward": {
+                        "TestId": 254,
+                        "Wuid": "W20261210-131408",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-131408:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "embedpy3-catch": {
+                        "TestId": 257,
+                        "Wuid": "W20261210-131409-1",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-131409-1:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "embedpy3": {
+                        "TestId": 259,
+                        "Wuid": "W20261210-131410",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-131410:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "embedpy3a": {
+                        "TestId": 260,
+                        "Wuid": "W20261210-131410-5",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-131410-5:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3embedactivity": {
+                        "TestId": 721,
+                        "Wuid": "W20261210-131705-2",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-131705-2:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3import": {
+                        "TestId": 722,
+                        "Wuid": "W20261210-131705-4",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-131705-4:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3streame": {
+                        "TestId": 723,
+                        "Wuid": "W20261210-131705",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-131705:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3streame2": {
+                        "TestId": 724,
+                        "Wuid": "W20261210-131705-1",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-131705-1:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3streame3": {
+                        "TestId": 725,
+                        "Wuid": "W20261210-131705-8",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-131705-8:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "embedpy3-fold": {
+                        "TestId": 258,
+                        "Wuid": "W20261210-131409-4",
+                        "Problem": "Eclcc problem",
+                        "Code": "1",
+                        "Msg": ""
+                    }
+                }
+            },
+            {
+                "thor": {
+                    "embedpy3a": {
+                        "TestId": 246,
+                        "Wuid": "W20261210-132328-2",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-132328-2:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3embedactivity": {
+                        "TestId": 688,
+                        "Wuid": "W20261210-132726-4",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-132726-4:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3import": {
+                        "TestId": 689,
+                        "Wuid": "W20261210-132726-1",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-132726-1:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3streame": {
+                        "TestId": 690,
+                        "Wuid": "W20261210-132726-7",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-132726-7:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3streame2": {
+                        "TestId": 691,
+                        "Wuid": "W20261210-132726-3",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-132726-3:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3streame3": {
+                        "TestId": 692,
+                        "Wuid": "W20261210-132727",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "System error: 6262: Error loading /var/lib/HPCCSystems/myeclccserver/libW20261210-132727:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    }
+                }
+            },
+            {
+                "roxie": {
+                    "embedforward": {
+                        "TestId": 268,
+                        "Wuid": "W20261210-133740",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "Error loading /var/lib/HPCCSystems/queries/myroxie/libW20261210-133740:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "embedpy3-catch": {
+                        "TestId": 271,
+                        "Wuid": "W20261210-133741",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "Error loading /var/lib/HPCCSystems/queries/myroxie/libW20261210-133741:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "embedpy3": {
+                        "TestId": 273,
+                        "Wuid": "W20261210-133742-3",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "Error loading /var/lib/HPCCSystems/queries/myroxie/libW20261210-133742-3:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "embedpy3a": {
+                        "TestId": 274,
+                        "Wuid": "W20261210-133742",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "Error loading /var/lib/HPCCSystems/queries/myroxie/libW20261210-133742:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3embedactivity": {
+                        "TestId": 739,
+                        "Wuid": "W20261210-134052",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "Error loading /var/lib/HPCCSystems/queries/myroxie/libW20261210-134052:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3import": {
+                        "TestId": 740,
+                        "Wuid": "W20261210-134052-5",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "Error loading /var/lib/HPCCSystems/queries/myroxie/libW20261210-134052-5:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3streame": {
+                        "TestId": 741,
+                        "Wuid": "W20261210-134052-2",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "Error loading /var/lib/HPCCSystems/queries/myroxie/libW20261210-134052-2:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3streame2": {
+                        "TestId": 742,
+                        "Wuid": "W20261210-134052-4",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "Error loading /var/lib/HPCCSystems/queries/myroxie/libW20261210-134052-4:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "py3streame3": {
+                        "TestId": 743,
+                        "Wuid": "W20261210-134053",
+                        "Problem": "Exception",
+                        "Code": "6262",
+                        "Msg": "Error loading /var/lib/HPCCSystems/queries/myroxie/libW20261210-134053:so: /lib/x86_64-linux-gnu/libpython3:10:so:1:0: undefined symbol: XML_SetHashSalt16Bytes"
+                    },
+                    "embedpy3-fold": {
+                        "TestId": 272,
+                        "Wuid": "W20261210-133741-5",
+                        "Problem": "Eclcc problem",
+                        "Code": "1",
+                        "Msg": ""
+                    }
+                }
+            }
+        ]
+    }
+}
