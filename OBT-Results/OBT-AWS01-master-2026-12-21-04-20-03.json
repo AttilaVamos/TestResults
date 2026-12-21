@@ -1,0 +1,93 @@
+{
+    "OBTResult": {
+        "Env": {
+            "BuildSystem": "Ubuntu_22_04_5_LTS",
+            "Hardware": "CPU/Cores: 16, RAM: 30 GB",
+            "IPAddress": "10.20.0.190 (OBT-AWS01)"
+        },
+        "BuildSet": {
+            "Branch": "master",
+            "BranchDate": "Sun Dec 20 23:33:28 2026",
+            "BranchSHA": "45E8876F",
+            "BuildType": "RelWithDebInfo",
+            "Target": "BM/VM"
+        },
+        "Exclusion": {},
+        "ThorConfig": {
+            "Slaves": "4",
+            "Channels": "1"
+        },
+        "Tasks": [
+            {
+                "Build": {
+                    "Result": "SUCCEED",
+                    "CMake": {
+                        "Formatted": "28 sec (00:00:28)",
+                        "RawSec": "28"
+                    },
+                    "Build": {
+                        "Formatted": "522 sec (00:08:42)",
+                        "RawSec": "522"
+                    },
+                    "Package": {
+                        "Formatted": "102 sec (00:01:42)",
+                        "RawSec": "102"
+                    },
+                    "Altogether": {
+                        "Formatted": "780 sec (00:13:00)",
+                        "RawSec": "780"
+                    }
+                }
+            },
+            {
+                "Setup": {
+                    "Result": "PASSED",
+                    "Thor": {
+                        "Total": "3",
+                        "Pass": "3",
+                        "Fail": "0",
+                        "Result": "PASSED",
+                        "Elaps": {
+                            "Formatted": "372 sec (00:06:12)",
+                            "RawSec": "372"
+                        }
+                    },
+                    "Roxie": {
+                        "Total": "5",
+                        "Pass": "5",
+                        "Fail": "0",
+                        "Result": "PASSED",
+                        "Elaps": {
+                            "Formatted": "82 sec (00:01:22)",
+                            "RawSec": "82"
+                        }
+                    }
+                },
+                "Performance": {
+                    "Result": "PASSED",
+                    "Thor": {
+                        "Total": "326",
+                        "Pass": "326",
+                        "Fail": "0",
+                        "Result": "PASSED",
+                        "Elaps": {
+                            "Formatted": "7655 sec (02:07:35)",
+                            "RawSec": "7655"
+                        }
+                    },
+                    "Roxie": {
+                        "Total": "353",
+                        "Pass": "353",
+                        "Fail": "0",
+                        "Result": "PASSED",
+                        "Elaps": {
+                            "Formatted": "6717 sec (01:51:57)",
+                            "RawSec": "6717"
+                        }
+                    }
+                }
+            }
+        ],
+        "Errors": []
+    }
+}
