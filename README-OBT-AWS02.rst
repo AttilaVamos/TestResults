@@ -1,6 +1,2 @@
-  Updated on: Thu Dec 31 06:32:00 AM UTC 2026.
-  -new file: OBT-Results/OBT-AWS02-master-2026-12-31-04-11-29.json
- 
-6 result files (older than 60 days) archived.
-1 new archive added.
-  -new file: OBT-Results/results-2026-11.zip
+  Updated on: Thu Dec 31 08:50:04 AM UTC 2026.
+  -new file: OBT-Results/OBT-AWS02-candidate-10.8.x-2026-12-31-06-32-09.json
